@@ -31,7 +31,7 @@ const Services = () => {
     <>
       <Navbar />
 
-      <div className="Services" ref={servicesRef}>
+      <div className="Services" ref={servicesRef} style={{backgroundImage: "url(/pexels-photo-1450082.jpeg)", height: "100%"}}>
         <h3 className="title">Services</h3>
 
         <div

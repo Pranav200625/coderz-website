@@ -8,7 +8,7 @@ const Contact = () => {
   return (
     <>
     <Navbar />
-    <div style={{marginTop: "0px"}} className="Contact" ref={contactRef}>
+    <div style={{marginTop: "0px", backgroundImage: "url(/pexels-photo-1450082.jpeg)", height: "100%"}} className="Contact" ref={contactRef}>
       <h3 style={{textAlign: "center"}}>Contact Us</h3>
 
       {/* CONTACT FORM */}
